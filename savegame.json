@@ -1,0 +1,23 @@
+{
+  "name": "Hero",
+  "hp": 155,
+  "maxHp": 190,
+  "damage": 20,
+  "armor": 5,
+  "level": 5,
+  "exp": 23.75,
+  "nextLevelExp": 253.125,
+  "inventory": [],
+  "skills": [
+    {
+      "name": "Сильный Удар",
+      "extraDamage": 20,
+      "cd": 0
+    },
+    {
+      "name": "Щит Веры",
+      "heal": 30,
+      "cd": 0
+    }
+  ]
+}
